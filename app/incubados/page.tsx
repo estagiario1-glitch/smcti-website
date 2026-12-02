@@ -65,19 +65,6 @@ const incubadasData: Incubada[] = [
     products: ["Recrutamento", "Seleção", "Assessoria ao RH"]
   },
   {
-    id: 3,
-    name: "PhBot",
-    logo: "/assets/images/logosincubadas/phbot.png",
-    description: "O que voce faz pela água hoje o planeta devolvera amanhã!",
-    startDate: "16/01/2026",
-    segmento: "Automação IoT",
-    fullDescription: "A pHbot é uma empresa de tecnologia voltada para o monitoramento inteligente da qualidade da água em piscinas, aquários e sistemas de abastecimento. Com soluções baseadas em sensores de alta precisão, automação e Internet das Coisas (IoT), a pHbot oferece produtos inovadores que medem e ajustam os níveis de pH, cloro e outros parâmetros em tempo real.",
-    founder: "João Carlos Patella Claveiro Fagundez",
-    email: "phbotpbpr@gmail.com",
-    phone: "(46) 99106-9195",
-    products: ["pH01", "EcoTank", "Aquashield"]
-  },
-  {
     id: 4,
     name: "Cash Local",
     logo: "/assets/images/logosincubadas/cash.png",
@@ -119,20 +106,6 @@ const incubadasData: Incubada[] = [
     email: "Comercial@consegsys.com.br",
     phone: "(46) 99900-2829",
     products: ["CRM para o agronegócio", "Chatbot", "Aplicativos e sistemas sob demanda"]
-  },
-  {
-    id: 7,
-    name: "Flumia Flow",
-    logo: "/assets/images/logosincubadas/flumia.png",
-    description: "A flum.ia é a ponte entre o atendimento humano e a automação inteligente",
-    startDate: "26/01/2026",
-    segmento: "Software",
-    link: "https://www.flumia.com.br",
-    fullDescription: "O Flumia Flow é um vendedor digital automatizado para WhatsApp. Ele atende clientes, gera orçamentos, fecha pedidos e integra tudo ao seu ERP, funcionando 24 horas por dia.",
-    founder: "Luiz Felipe Beatrici",
-    email: "flumiaflow@gmail.com",
-    phone: "(46) 99933-5308",
-    products: ["Solução via Whatsapp para vendas e consulta de preços"]
   },
   {
     id: 8,
