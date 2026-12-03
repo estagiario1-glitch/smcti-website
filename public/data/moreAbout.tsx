@@ -1280,7 +1280,7 @@ export const moreAbout = [
           <br />
           <u>Parceiros:</u> SMCTI e Senac
           <br />
-          <u>Período:</u> 16/11/2026 a 30/11/2026, de segunda a quinta-feira, das 13h30 às 17h30
+          <u>Período:</u> 25/11/2026 a 09/12/2026, de segunda a sexta-feira, das 13h30 às 17h30
           <br />
           <u>Local do curso:</u> Unidade Móvel de Inovação e Inteligência Artificial - Pato Branco
           <br />
@@ -1363,7 +1363,7 @@ export const moreAbout = [
           <br />
           <u>Parceiros:</u> SMCTI e Senac
           <br />
-          <u>Período:</u> 07/12/2026 a 11/12/2026, de segunda a sexta-feira, das 13h30 às 16h30
+          <u>Período:</u> 10/12/2026 a 16/12/2026, de quinta a quarta-feira, das 13h30 às 17h30
           <br />
           <u>Local do curso:</u> Unidade Móvel de Inovação e Inteligência Artificial - Pato Branco
           <br />
@@ -1448,7 +1448,7 @@ export const moreAbout = [
           <br />
           <u>Parceiros:</u> SMCTI e Senac
           <br />
-          <u>Período:</u> 02/12/2026 a 10/12/2026, às terças, quartas e quintas-feiras, das 19h00 às 22h00
+          <u>Período:</u> 03/12/2026 a 10/12/2026, às terças, quartas, quintas e sextas-feiras, das 19h00 às 22h00
           <br />
           <u>Local do curso:</u> Unidade Móvel de Inovação e Inteligência Artificial - Pato Branco
           <br />
